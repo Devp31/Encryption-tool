@@ -1,0 +1,2 @@
+# No external dependencies required
+# Uses: tkinter (stdlib), base64 (stdlib)
